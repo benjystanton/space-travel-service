@@ -1,0 +1,31 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Question page template – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block containerStart %}
+  {{ govukBackLink({
+    text: "Back",
+    href: "javascript:window.history.back()"
+  }) }}
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+
+      <h1 class="govuk-heading-l">
+        Sorry, space travel to Jupiter is not currently on offer
+      </h1>
+
+      <p class="govuk-body">Try again later.</p>
+      <p class="govuk-body">
+        <a class="govuk-link" href="index">Return to the start page</a>
+      </p>
+
+    </div>
+  </div>
+
+{% endblock %}
